@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "uvpMPv2361E=",
+  "success": true,
+  "projectFilePath": "C:\\src\\GeoGrid\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Jocelyn\\.nuget\\packages\\spectre.console\\0.55.2\\spectre.console.0.55.2.nupkg.sha512",
+    "C:\\Users\\Jocelyn\\.nuget\\packages\\spectre.console.ansi\\0.55.2\\spectre.console.ansi.0.55.2.nupkg.sha512"
+  ],
+  "logs": []
+}
